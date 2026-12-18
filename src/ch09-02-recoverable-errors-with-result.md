@@ -710,8 +710,8 @@ this is just a different, more ergonomic way to write it.
 `username`の新規`String`の生成を関数の冒頭に移動しました; その部分は変化していません。
 変数`username_file`を生成する代わりに、
 `read_to_string`の呼び出しを直接`File::open("hello.txt")?`の結果に連結させました。
-それでも、`read_to_string`呼び出しの末尾には`?`があり、`File::open`と`read_to_string`両方が成功したら、
-エラーを返すというよりもそれでも、`username`を含む`Ok`値を返します。機能もまたリスト9-6及び、9-7と同じです;
+`read_to_string`呼び出しの末尾には依然として`?`があり、`File::open`と`read_to_string`両方が成功したら、
+エラーを返すのではなく、`username`を含む`Ok`値を返します。機能もまたリスト9-6及び、9-7と同じです;
 ただ単に異なるバージョンのよりエルゴノミックな書き方なのです。
 
 <!--
@@ -810,7 +810,7 @@ message:
 -->
 
 このコードはファイルを開きますが、これは失敗する可能性があります。
-`?`演算子は`File::open`によって返される`Result`値を確認して対処しますが、この`main`関数は`Result`ではなく`()`の戻り値型を持っています。 
+`?`演算子は`File::open`によって返される`Result`値を確認して対処しますが、この`main`関数は`Result`ではなく`()`の戻り値型を持っています。
 このコードをコンパイルすると、以下のようなエラーメッセージが得られます:
 
 ```console
