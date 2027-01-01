@@ -11,7 +11,7 @@ error[E0106]: missing lifetime specifier
   = help: this function's return type contains a borrowed value, but the signature does not say whether it is borrowed from `x` or `y`
    (ヘルプ: この関数の戻り値型は借用された値を含んでいますが、シグネチャは、それが`x`と`y`どちらから借用されたものなのか宣言していません)
 help: consider introducing a named lifetime parameter
-(ヘルプ: 名前付きライフライム引数の導入を検討してください)
+(ヘルプ: 名前付きライフタイム引数の導入を検討してください)
   |
 9 | fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
   |           ++++     ++          ++          ++
